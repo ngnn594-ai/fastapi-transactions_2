@@ -1,0 +1,7 @@
+id,type,amount,category,date,comment
+1,expense,200.0,food,2025-01-03,updated
+2,expense,50.0,food,2026-06-23,lunch cafe
+3,income,200.0,bonus,2026-06-24,bonus pay
+4,income,1000.0,salary,2025-01-01,test income
+5,expense,100.0,food,2025-01-02,lunch
+7,income,1000.0,salary,2025-01-01,scenario

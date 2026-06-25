@@ -1,0 +1,37 @@
+2026-06-26 02:41:20,380 ERROR Import error. Row 1. Data={'type': 'income', 'amount': '-1000', 'category': 'sal', 'date': '2026-13-40', 'comment': 'a'}
+Traceback (most recent call last):
+  File "E:\fastAPI\app\service\service.py", line 90, in import_transactions
+    transaction = TransactionCrete(**row)
+  File "E:\fastAPI\.venv\Lib\site-packages\pydantic\main.py", line 263, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 3 validation errors for TransactionCrete
+amount
+  Input should be greater than 0 [type=greater_than, input_value='-1000', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/greater_than
+date
+  Input should be a valid date or datetime, month value is outside expected range of 1-12 [type=date_from_datetime_parsing, input_value='2026-13-40', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/date_from_datetime_parsing
+comment
+  String should have at least 3 characters [type=string_too_short, input_value='a', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short
+2026-06-26 02:41:20,414 ERROR Import error. Row 2. Data={'type': 'expense', 'amount': 'abc', 'category': 'fo', 'date': 'not-date', 'comment': 'loooooooooooooongcomment'}
+Traceback (most recent call last):
+  File "E:\fastAPI\app\service\service.py", line 90, in import_transactions
+    transaction = TransactionCrete(**row)
+  File "E:\fastAPI\.venv\Lib\site-packages\pydantic\main.py", line 263, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 4 validation errors for TransactionCrete
+amount
+  Input should be a valid number, unable to parse string as a number [type=float_parsing, input_value='abc', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/float_parsing
+category
+  String should have at least 3 characters [type=string_too_short, input_value='fo', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short
+date
+  Input should be a valid date or datetime, input is too short [type=date_from_datetime_parsing, input_value='not-date', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/date_from_datetime_parsing
+comment
+  String should have at most 20 characters [type=string_too_long, input_value='loooooooooooooongcomment', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_too_long
+2026-06-26 02:41:43,478 ERROR Empty CSV file
+2026-06-26 02:41:49,813 ERROR Empty CSV file

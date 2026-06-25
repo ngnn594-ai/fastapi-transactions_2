@@ -1,0 +1,4 @@
+type,amount,category,date,comment
+income,50000,salary,2025-01-10,January salary
+expense,1500,food,2025-01-11,Groceries
+expense,800,transport,2025-01-12,Taxi

@@ -1,0 +1,72 @@
+id,type,amount,category,date,comment
+2,expense,50.0,food,2026-06-23,lunch cafe
+5,expense,50.0,food,2026-06-23,lunch cafe
+7,income,1000.5,salary,2026-06-22,paycheck
+8,expense,10.0,food,2026-06-23,coffee
+9,expense,99.99,transport,2026-06-24,taxi ride
+10,income,1000.0,salary,2026-06-22,june salary
+12,income,200.0,bonus,2026-06-24,bonus pay
+13,income,1.0,string,string,string
+14,income,1.0,string,2026-06-22,string
+15,income,200.0,bonus,2026-06-24,bonus pay
+16,income,1000.0,salary,2026-06-22,june salary
+17,expense,50.0,food,2026-06-23,lunch cafe
+18,income,200.0,bonus,2026-06-24,bonus pay
+19,income,1000.0,salary,2026-06-22,june salary
+20,expense,50.0,food,2026-06-23,lunch cafe
+21,income,200.0,bonus,2026-06-24,bonus pay
+22,income,1000.0,salary,2026-06-22,june salary
+23,expense,50.0,food,2026-06-23,lunch cafe
+24,income,200.0,bonus,2026-06-24,bonus pay
+25,income,1000.0,salary,2026-06-22,june salary
+26,expense,50.0,food,2026-06-23,lunch cafe
+27,income,200.0,bonus,2026-06-24,bonus pay
+28,income,1000.0,salary,2026-06-22,june salary
+29,expense,50.0,food,2026-06-23,lunch cafe
+30,income,200.0,bonus,2026-06-24,bonus pay
+31,income,1000.0,salary,2026-06-22,june salary
+32,expense,50.0,food,2026-06-23,lunch cafe
+33,income,200.0,bonus,2026-06-24,bonus pay
+34,income,1000.0,salary,2026-06-22,june salary
+35,expense,50.0,food,2026-06-23,lunch cafe
+36,income,200.0,bonus,2026-06-24,bonus pay
+37,income,1000.0,salary,2026-06-22,june salary
+38,expense,50.0,food,2026-06-23,lunch cafe
+39,income,200.0,bonus,2026-06-24,bonus pay
+40,income,1000.0,salary,2026-06-22,june salary
+41,expense,50.0,food,2026-06-23,lunch cafe
+42,income,200.0,bonus,2026-06-24,bonus pay
+43,income,1000.0,salary,2026-06-22,june salary
+44,expense,50.0,food,2026-06-23,lunch cafe
+45,income,200.0,bonus,2026-06-24,bonus pay
+46,income,1000.0,salary,2026-06-22,june salary
+47,expense,50.0,food,2026-06-23,lunch cafe
+48,income,200.0,bonus,2026-06-24,bonus pay
+49,income,1000.0,salary,2026-06-22,june salary
+50,expense,50.0,food,2026-06-23,lunch cafe
+51,income,200.0,bonus,2026-06-24,bonus pay
+52,income,1000.0,salary,2026-06-22,june salary
+53,expense,50.0,food,2026-06-23,lunch cafe
+54,income,200.0,bonus,2026-06-24,bonus pay
+55,income,1000.0,salary,2026-06-22,june salary
+56,expense,50.0,food,2026-06-23,lunch cafe
+57,income,200.0,bonus,2026-06-24,bonus pay
+58,income,1000.0,salary,2026-06-22,june salary
+59,expense,50.0,food,2026-06-23,lunch cafe
+60,income,200.0,bonus,2026-06-24,bonus pay
+61,income,1000.0,salary,2026-06-22,june salary
+62,expense,50.0,food,2026-06-23,lunch cafe
+63,income,200.0,bonus,2026-06-24,bonus pay
+64,income,1000.0,salary,2026-06-22,june salary
+65,expense,50.0,food,2026-06-23,lunch cafe
+66,income,200.0,bonus,2026-06-24,bonus pay
+67,income,1.0,string,2026-06-25,string
+68,income,1.0,string,2026-06-25,string
+69,income,1.0,string,2026-06-25,string
+70,income,1.0,string,2026-06-25,string
+71,income,1.0,string,2026-06-25,string
+72,income,1.0,string,2026-06-25,string
+73,income,1.0,string,2026-06-25,string
+74,income,1.0,string,2026-06-25,string
+75,income,1.0,string,2026-06-25,string
+76,income,1.0,string,2026-06-25,string
